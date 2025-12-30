@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our 5 Years ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=Poppins&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#ffe4f0,#ffffff);color:#333;text-align:center;overflow-x:hidden;}
+section{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:20px;}
+h1,h2,h3{font-family:'Playfair Display',serif}
+button{margin-top:25px;padding:12px 28px;border:none;border-radius:30px;background:#ff6f91;color:white;font-size:1rem;cursor:pointer;}
+.hidden{display:none}
+.big-emoji{font-size:6rem;cursor:pointer;animation:pulse 1.5s infinite;}
+@keyframes pulse{0%{transform:scale(1)}50%{transform:scale(1.1)}100%{transform:scale(1)}}
+.card{max-width:750px;background:#fff;padding:30px;border-radius:22px;box-shadow:0 12px 30px rgba(0,0,0,0.1);animation:fadeUp 0.6s ease;text-align:left;}
+.card p{margin:10px 0;line-height:1.7}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.teddy{font-size:5rem;animation:bounce 1.5s infinite;}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-20px)}}
+.heart{position:fixed;font-size:18px;animation:float 5s linear infinite;}
+@keyframes float{from{transform:translateY(100vh);opacity:1}to{transform:translateY(-10vh);opacity:0}}
+.fade-text{animation:fadeIn 2s ease forwards;opacity:0;}
+@keyframes fadeIn{to{opacity:1}}
+</style>
+</head>
+<body>
+
+<audio id="music" loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_bf99623a29.mp3?filename=love-10991.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Slide 0: It's our special day -->
+<section id="slide0">
+  <h1 class="fade-text">It's our special day 💕</h1>
+  <div class="teddy">🧸</div>
+  <button onclick="goSlide1()">Tap to continue ✨</button>
+</section>
+
+<!-- Slide 1: I want to say something -->
+<section id="slide1" class="hidden">
+  <h1 class="fade-text">I want to say you something 💌</h1>
+  <button onclick="goSlide2()">Tap to continue ✨</button>
+</section>
+
+<!-- Slide 2: Happy Anniversary -->
+<section id="slide2" class="hidden">
+  <h1 class="fade-text">Happy Anniversary, my love ❤️</h1>
+  <button onclick="goSlide3()">Tap to continue ✨</button>
+</section>
+
+<!-- Slide 3: Letter emoji -->
+<section id="slide3" class="hidden">
+  <div class="big-emoji" onclick="goSlide4()">💌</div>
+  <p>(Tap the letter)</p>
+</section>
+
+<!-- Slide 4: Letter content -->
+<section id="slide4" class="hidden">
+  <div class="card">
+    <h2>💌 Letter</h2>
+    <p><strong>Hey love,</strong></p>
+    <p>I can’t believe we’ve been together for five years, and I truly hope we stay together forever. These five years weren’t perfect — there were ups and downs, twists and turns — but we still chose to stay with each other every time.</p>
+    <p>I know we fight sometimes… maybe even a lot 😅, but they say you only fight with the ones you truly love.</p>
+    <p>As the years pass, our love and our bond keep growing stronger. We’re becoming more mature and more understanding of each other, and that means everything to me.</p>
+    <p>I don’t have enough words to explain how lucky I am to have you by my side, and I pray that you always stay with me.</p>
+    <p><strong>Happy Anniversary, my love 💕</strong><br>Many more to come.</p>
+    <button onclick="goSlide5()">Let’s have a look at our journey →</button>
+  </div>
+</section>
+
+<!-- Slide 5: Timeline -->
+<section id="slide5" class="hidden">
+  <div class="card">
+    <h2>📜 Our Journey</h2>
+    <p><strong>Year 1 —</strong> The best year ever, because you entered my life. Everything was new, sweet, and full of lovey-dovey moments 💞</p>
+    <p><strong>Year 2 —</strong> The toughest year, because distance came in between us. Missing you wasn’t easy at all 🥺</p>
+    <p><strong>Year 3 —</strong> Still long distance, still struggling… but still holding on to each other 🤍</p>
+    <p><strong>Year 4 —</strong> Things started getting better. I came back, we met again, and it felt comforting and happy 💕</p>
+    <p><strong>Year 5 —</strong> A mix of ups and downs. We fought, we learned, but it still feels nice and special — because it’s you ❤️</p>
+    <button onclick="goSlide6()">Do you want to know my bestest memory? 🌧️</button>
+  </div>
+</section>
+
+<!-- Slide 6: Memory -->
+<section id="slide6" class="hidden">
+  <div class="card">
+    <h2>🌧️ My Bestest Memory</h2>
+    <p><strong>9 June 2023</strong> — the day that lives in my heart.</p>
+    <p>Riding the bike in the rain, going to the dam, my arms wrapped around you tight while the raindrops kept falling.</p>
+    <p>The road was wet, the air was cold, but I felt so safe and happy holding you.</p>
+    <p>In that moment, everything felt calm, simple, and perfect. That day wasn’t just a memory — it felt like home 🤍</p>
+    <button onclick="goSlide7()">One last thing ❤️</button>
+  </div>
+</section>
+
+<!-- Slide 7: Why I still choose you -->
+<section id="slide7" class="hidden">
+  <div class="card">
+    <h2>❤️ Why I Still Choose You</h2>
+    <p>• You stayed with me even when distance tried to pull us apart.</p>
+    <p>• With you, I feel safe — calm in a way I’ve never felt before.</p>
+    <p>• The way you handle me, understand me, and care for me is something no one else ever could.</p>
+    <p>• You feel like home — familiar, comforting, and always mine.</p>
+    <p>• You may be a little <em>ziddi</em> sometimes 😅, but you always try to understand my situation.</p>
+    <p>• You stood by me through my highs and lows, my smiles and my tears.</p>
+    <p>• Even after everything, you still choose me — and that makes my heart choose you again and again.</p>
+    <h3 style="margin-top:20px;">Five years down — always you ❤️</h3>
+  </div>
+</section>
+
+<script>
+const slide0=document.getElementById("slide0");
+const slide1=document.getElementById("slide1");
+const slide2=document.getElementById("slide2");
+const slide3=document.getElementById("slide3");
+const slide4=document.getElementById("slide4");
+const slide5=document.getElementById("slide5");
+const slide6=document.getElementById("slide6");
+const slide7=document.getElementById("slide7");
+
+function startMusic(){
+  const music=document.getElementById("music");
+  music.play().catch(()=>{});
+  setInterval(()=>{
+    const h=document.createElement("div");
+    h.className="heart";
+    h.innerHTML="❤️";
+    h.style.left=Math.random()*100+"vw";
+    document.body.appendChild(h);
+    setTimeout(()=>h.remove(),5000);
+  },400);
+}
+
+function goSlide1(){ startMusic(); slide0.classList.add("hidden"); slide1.classList.remove("hidden"); }
+function goSlide2(){ slide1.classList.add("hidden"); slide2.classList.remove("hidden"); }
+function goSlide3(){ slide2.classList.add("hidden"); slide3.classList.remove("hidden"); }
+function goSlide4(){ slide3.classList.add("hidden"); slide4.classList.remove("hidden"); }
+function goSlide5(){ slide4.classList.add("hidden"); slide5.classList.remove("hidden"); }
+function goSlide6(){ slide5.classList.add("hidden"); slide6.classList.remove("hidden"); }
+function goSlide7(){ slide6.classList.add("hidden"); slide7.classList.remove("hidden"); }
+</script>
+
+</body>
+</html>8p
